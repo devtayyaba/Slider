@@ -1,0 +1,145 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap");
+
+* {
+  font-family: "Inter", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, rgb(175, 181, 184), rgb(221, 229, 235));
+}
+
+.card-wrapper {
+  overflow: hidden;
+
+  max-width: 1200px;
+  margin: 0 60px 50px;
+}
+.card-list .card-item {
+  list-style: none;
+}
+
+.card-list .card-item .card-link {
+  user-select: none;
+  display: block;
+  background-color: #fff;
+  padding: 12px;
+  border-radius: 12px;
+  text-decoration: none;
+  border: 1px solid transparent;
+  box-shadow: 0px 10px 10px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease-in;
+}
+
+.card-list .card-item .card-link:active {
+  cursor: grabbing;
+}
+
+.card-list .card-item .card-link:hover {
+  border-color: rgb(77, 77, 199);
+  transform: translateY(-6px);
+  box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.15);
+}
+
+.card-list .card-item .card-link .card-img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.card-list .card-link .badge {
+  color: rgb(39, 39, 209);
+  background-color: rgb(197, 197, 231);
+  margin: 12px 0px 14px;
+  padding: 5px 10px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  border-radius: 50px;
+  width: fit-content;
+}
+
+.card-list .card-link .editor {
+  color: rgb(172, 120, 54);
+  background-color: rgb(231, 223, 213);
+}
+.card-list .card-link .ai {
+  color: rgb(255, 0, 128);
+  background-color: rgb(224, 163, 211);
+}
+.card-list .card-link .animator {
+  color: rgb(56, 184, 17);
+  background-color: rgb(209, 235, 203);
+}
+.card-list .card-link .designer {
+  color: rgb(240, 1, 1);
+  background-color: rgb(231, 173, 171);
+}
+
+.card-list .card-link .card-title {
+  font-size: 1.12rem;
+  font-weight: 600;
+  color: #000;
+  line-height: 1.4;
+}
+
+.card-list .card-link .card-btn {
+  margin: 25px 0px 5px;
+  color: rgb(121, 121, 218);
+  height: 35px;
+  width: 35px;
+  border-radius: 50%;
+  background-color: transparent;
+  border: 1px solid rgb(39, 39, 209);
+  transform: rotate(-45deg);
+  cursor: pointer;
+}
+
+.card-list .card-link:hover .card-btn {
+  color: #fff;
+  background-color: rgb(119, 119, 212);
+}
+
+.card-wrapper .swiper-pagination-bullet {
+  width: 15px;
+  height: 15px;
+  opacity: 0.5;
+  background: rgb(129, 129, 238);
+  transition: 0.3s;
+}
+
+.card-wrapper .swiper-pagination-bullet-active {
+  opacity: 1;
+  transform: scale(1.2);
+  background: rgb(77, 77, 199);
+}
+
+.card-wrapper .swiper-btn {
+  color: rgb(129, 129, 238);
+  margin-top: -35px;
+  transition: 0.3s;
+}
+
+.card-wrapper .swiper-btn:hover {
+  color: rgb(77, 77, 199);
+}
+
+.btns {
+  margin-top: 20px;
+}
+
+@media screen and (max-width: 768px) {
+  .card-wrapper {
+    margin: 0 10px 20px;
+  }
+
+  .card-wrapper .swiper-btn {
+    display: none;
+  }
+}
